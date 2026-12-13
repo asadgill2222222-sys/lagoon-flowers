@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lagoon-flowers.vercel.app/sitemap.xml
